@@ -1,0 +1,13 @@
+{
+  "name": "perfect-laundry",
+  "version": "1.0.0",
+  "description": "Perfect Laundry - Premium Laundry & Dry Cleaning Web App",
+  "main": "server.py",
+  "scripts": {
+    "start": "python server.py",
+    "dev": "python server.py"
+  },
+  "keywords": [],
+  "author": "Perfect Laundry",
+  "license": "ISC"
+}

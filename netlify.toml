@@ -1,0 +1,34 @@
+[build]
+  publish = "."
+
+# Netlify Pretty URLs configuration
+[processing]
+  skip_processing = false
+[processing.html]
+  pretty_urls = true
+
+# Service clean URL redirects
+[[redirects]]
+  from = "/services/dry-cleaning"
+  to = "/services/dry-cleaning.html"
+  status = 200
+
+[[redirects]]
+  from = "/services/saree-care"
+  to = "/services/saree-care.html"
+  status = 200
+
+[[redirects]]
+  from = "/services/special-services"
+  to = "/services/special-services.html"
+  status = 200
+
+[[redirects]]
+  from = "/services/specialty-cleaning"
+  to = "/services/specialty-cleaning.html"
+  status = 200
+
+[[redirects]]
+  from = "/services/wash-and-fold-iron"
+  to = "/services/wash-and-fold-iron.html"
+  status = 200
